@@ -1,0 +1,16 @@
+# LiveKit Agents SDK with Sarvam and OpenAI plugins
+livekit-agents[sarvam,openai,silero]>=1.0.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Google Calendar API (for appointment booking)
+google-api-python-client>=2.100.0
+google-auth-httplib2>=0.2.0
+google-auth-oauthlib>=1.2.0
+
+# LiveKit Server SDK (for SIP trunk setup and call transfer)
+livekit-api>=0.7.0
+
+# Logging
+colorlog>=6.8.0
