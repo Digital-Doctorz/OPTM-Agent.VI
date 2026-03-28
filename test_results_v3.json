@@ -1,0 +1,105 @@
+[
+  {
+    "name": "/v2/slots/available",
+    "url": "https://api.cal.com/v2/slots/available",
+    "version": "2024-08-13",
+    "params": {
+      "eventTypeId": "5088926",
+      "startTime": "2026-03-26T00:00:00Z",
+      "endTime": "2026-03-26T23:59:59Z",
+      "timeZone": "Asia/Kolkata"
+    },
+    "status": 200,
+    "response": {
+      "data": {
+        "slots": {
+          "2026-03-26": [
+            {
+              "time": "2026-03-26T11:00:00.000+05:30"
+            },
+            {
+              "time": "2026-03-26T12:00:00.000+05:30"
+            },
+            {
+              "time": "2026-03-26T13:00:00.000+05:30"
+            }
+          ]
+        }
+      },
+      "status": "success"
+    }
+  },
+  {
+    "name": "/v2/slots (startTime/endTime)",
+    "url": "https://api.cal.com/v2/slots",
+    "version": "2024-08-13",
+    "params": {
+      "eventTypeId": "5088926",
+      "startTime": "2026-03-26T00:00:00Z",
+      "endTime": "2026-03-26T23:59:59Z",
+      "timeZone": "Asia/Kolkata"
+    },
+    "status": 404,
+    "response": {
+      "status": "error",
+      "timestamp": "2026-03-25T09:53:18.108Z",
+      "path": "/v2/slots?eventTypeId=5088926&startTime=2026-03-26T00%3A00%3A00Z&endTime=2026-03-26T23%3A59%3A59Z&timeZone=Asia%2FKolkata",
+      "error": {
+        "code": "NotFoundException",
+        "message": "Cannot GET /v2/slots?eventTypeId=5088926&startTime=2026-03-26T00%3A00%3A00Z&endTime=2026-03-26T23%3A59%3A59Z&timeZone=Asia%2FKolkata",
+        "details": {
+          "message": "Cannot GET /v2/slots?eventTypeId=5088926&startTime=2026-03-26T00%3A00%3A00Z&endTime=2026-03-26T23%3A59%3A59Z&timeZone=Asia%2FKolkata",
+          "error": "Not Found",
+          "statusCode": 404
+        }
+      }
+    }
+  },
+  {
+    "name": "/v2/slots/available (start/end)",
+    "url": "https://api.cal.com/v2/slots/available",
+    "version": "2024-08-13",
+    "params": {
+      "eventTypeId": "5088926",
+      "start": "2026-03-26",
+      "end": "2026-03-26",
+      "timeZone": "Asia/Kolkata"
+    },
+    "status": 400,
+    "response": {
+      "status": "error",
+      "timestamp": "2026-03-25T09:53:18.476Z",
+      "path": "/v2/slots/available?eventTypeId=5088926&start=2026-03-26&end=2026-03-26&timeZone=Asia%2FKolkata",
+      "error": {
+        "code": "BadRequestException",
+        "message": "Bad Request Exception",
+        "details": {
+          "errors": [
+            {
+              "target": {
+                "eventTypeId": 5088926,
+                "timeZone": "Asia/Kolkata"
+              },
+              "property": "startTime",
+              "children": [],
+              "constraints": {
+                "isDateString": "startTime must be a valid ISO 8601 date string"
+              }
+            },
+            {
+              "target": {
+                "eventTypeId": 5088926,
+                "timeZone": "Asia/Kolkata"
+              },
+              "property": "endTime",
+              "children": [],
+              "constraints": {
+                "isDateString": "endTime must be a valid ISO 8601 date string"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+]

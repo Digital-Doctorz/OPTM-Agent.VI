@@ -1,0 +1,25 @@
+{
+  "pythonVersion": "3.14",
+  "pythonPlatform": "Windows",
+  "venv": ".venv",
+  "venvPath": ".",
+  "pythonPath": ".\\.venv\\Scripts\\python.exe",
+  "pythonInterpreterPath": ".\\.venv\\Scripts\\python.exe",
+  "typeCheckingMode": "basic",
+  "reportMissingImports": "none",
+  "reportMissingModuleSource": "none",
+  "reportUnknownMemberType": "none",
+  "reportUnknownVariableType": "none",
+  "reportUnknownArgumentType": "none",
+  "reportUnknownParameterType": "none",
+  "useLibraryCodeForTypes": true,
+  "extraPaths": [
+    ".venv/Lib/site-packages"
+  ],
+  "include": [
+    "."
+  ],
+  "exclude": [
+    "__pycache__"
+  ]
+}

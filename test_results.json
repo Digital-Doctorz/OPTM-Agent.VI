@@ -1,0 +1,75 @@
+[
+  {
+    "name": "/v2/me",
+    "url": "https://api.cal.com/v2/me",
+    "version": "2024-08-13",
+    "status": 200,
+    "response": {
+      "status": "success",
+      "data": {
+        "id": 1747431,
+        "email": "digitaldoctors.sales@gmail.com",
+        "name": "OPTM Health Care",
+        "avatarUrl": "https://lh3.googleusercontent.com/a/ACg8ocIMTEd0WgwFXquAb7wlOtqDqQuJR_zZjNKp23dVUA6d5_yXfQ=s96-c",
+        "bio": "",
+        "timeFormat": 12,
+        "defaultScheduleId": 878118,
+        "weekStart": "Sunday",
+        "timeZone": "Asia/Calcutta",
+        "username": "digital-doctors-qzpaug",
+        "organizationId": null
+      }
+    }
+  },
+  {
+    "name": "/v2/slots (v2024-08-13)",
+    "url": "https://api.cal.com/v2/slots?eventTypeId=5088926&start=2026-03-26&end=2026-03-26&timeZone=Asia/Kolkata",
+    "version": "2024-08-13",
+    "status": 404,
+    "response": {
+      "status": "error",
+      "timestamp": "2026-03-25T09:52:28.358Z",
+      "path": "/v2/slots?eventTypeId=5088926&start=2026-03-26&end=2026-03-26&timeZone=Asia%2FKolkata",
+      "error": {
+        "code": "NotFoundException",
+        "message": "Cannot GET /v2/slots?eventTypeId=5088926&start=2026-03-26&end=2026-03-26&timeZone=Asia%2FKolkata",
+        "details": {
+          "message": "Cannot GET /v2/slots?eventTypeId=5088926&start=2026-03-26&end=2026-03-26&timeZone=Asia%2FKolkata",
+          "error": "Not Found",
+          "statusCode": 404
+        }
+      }
+    }
+  },
+  {
+    "name": "/v2/slots (v2024-06-11)",
+    "url": "https://api.cal.com/v2/slots?eventTypeId=5088926&start=2026-03-26&end=2026-03-26&timeZone=Asia/Kolkata",
+    "version": "2024-06-11",
+    "status": 404,
+    "response": {
+      "status": "error",
+      "timestamp": "2026-03-25T09:52:28.700Z",
+      "path": "/v2/slots?eventTypeId=5088926&start=2026-03-26&end=2026-03-26&timeZone=Asia%2FKolkata",
+      "error": {
+        "code": "NotFoundException",
+        "message": "Cannot GET /v2/slots?eventTypeId=5088926&start=2026-03-26&end=2026-03-26&timeZone=Asia%2FKolkata",
+        "details": {
+          "message": "Cannot GET /v2/slots?eventTypeId=5088926&start=2026-03-26&end=2026-03-26&timeZone=Asia%2FKolkata",
+          "error": "Not Found",
+          "statusCode": 404
+        }
+      }
+    }
+  },
+  {
+    "name": "V1 Slots",
+    "url": "https://api.cal.com/v1/slots?apiKey=cal_live_8d3dd1fbf6ebfd847f96a72a45657c29&eventTypeId=5088926&start=2026-03-26&end=2026-03-26",
+    "status": 400,
+    "response": {
+      "message": "invalid_type in 'startTime': Required; invalid_type in 'endTime': Required",
+      "data": {
+        "traceId": "trace_7EfzzM7Xvoh8-yMjjq5iG"
+      }
+    }
+  }
+]
